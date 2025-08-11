@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Donaciones - Orzion Pro | Orzatty Studios</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="donations-page">
+    <div class="donations-container">
+        <header class="donations-header">
+            <a href="chat.html" class="back-btn">
+                <span>←</span>
+            </a>
+            <h1>Donaciones</h1>
+        </header>
+
+        <div class="donations-content">
+            <div class="donations-hero">
+                <div class="hero-icon">☕</div>
+                <h2>Apoya el desarrollo de Orzion Pro</h2>
+                <p>Tu apoyo nos ayuda a mantener y mejorar esta tecnología de IA avanzada.</p>
+            </div>
+
+            <div class="donation-options">
+                <div class="donation-card featured">
+                    <div class="card-header">
+                        <h3>☕ Café</h3>
+                        <div class="amount">$5 USD</div>
+                    </div>
+                    <p>Un pequeño gesto que significa mucho para nosotros</p>
+                    <button class="donate-btn-card" data-amount="5">
+                        Donar $5
+                    </button>
+                </div>
+
+                <div class="donation-card">
+                    <div class="card-header">
+                        <h3>🍕 Pizza</h3>
+                        <div class="amount">$15 USD</div>
+                    </div>
+                    <p>Ayúdanos a seguir trabajando en nuevas funciones</p>
+                    <button class="donate-btn-card" data-amount="15">
+                        Donar $15
+                    </button>
+                </div>
+
+                <div class="donation-card">
+                    <div class="card-header">
+                        <h3>🚀 Combustible</h3>
+                        <div class="amount">$50 USD</div>
+                    </div>
+                    <p>Impulsa el desarrollo de características avanzadas</p>
+                    <button class="donate-btn-card" data-amount="50">
+                        Donar $50
+                    </button>
+                </div>
+
+                <div class="donation-card custom">
+                    <div class="card-header">
+                        <h3>💎 Personalizado</h3>
+                        <div class="amount">Tu elección</div>
+                    </div>
+                    <p>Elige la cantidad que prefieras</p>
+                    <div class="custom-amount">
+                        <input type="number" id="customAmount" placeholder="$" min="1">
+                        <button class="donate-btn-card" id="customDonateBtn">
+                            Donar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="qr-donation-section">
+                <h3>📱 Donación Directa</h3>
+                <div class="qr-container">
+                    <div class="qr-code">
+                        <img src="attached_assets/uJKSUx_1754948971327.png" alt="Código QR para donaciones" class="qr-image">
+                    </div>
+                    <div class="qr-instructions">
+                        <h4>💰 ¡Escanea y Dona!</h4>
+                        <p>Usa tu aplicación de cámara o wallet favorita para escanear el código QR y realizar tu donación de forma rápida y segura.</p>
+                        
+                        <div class="donation-steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <span class="step-text">Abre tu cámara o wallet</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <span class="step-text">Escanea el código QR</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <span class="step-text">Confirma la donación</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <div class="method-icon">⚡</div>
+                        <span>Instantáneo</span>
+                    </div>
+                    <div class="payment-method">
+                        <div class="method-icon">🔒</div>
+                        <span>100% Seguro</span>
+                    </div>
+                    <div class="payment-method">
+                        <div class="method-icon">🌍</div>
+                        <span>Global</span>
+                    </div>
+                </div>
+                
+                <div style="margin: 16px 0; padding: 12px; background: var(--surface-light); border-radius: 8px; border: 1px solid var(--border);">
+                    <p style="margin: 0; font-size: 14px; color: var(--text-secondary); text-align: center;">
+                        ✅ Donación directa • Sin intermediarios • Procesamiento inmediato
+                    </p>
+                </div>
+            </div>
+
+            <div class="thank-you-section">
+                <h3>¡Gracias por tu apoyo!</h3>
+                <p>Cada contribución nos acerca más a nuestro objetivo de democratizar el acceso a la inteligencia artificial avanzada. Tu generosidad hace posible que Orzion Pro siga evolucionando.</p>
+                
+                <div class="supporters">
+                    <h4>Reconocimientos</h4>
+                    <p>Un agradecimiento especial a todos nuestros colaboradores que han hecho posible este proyecto.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="donations.js"></script>
+</body>
+</html>

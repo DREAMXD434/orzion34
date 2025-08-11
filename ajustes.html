@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Configuración - Orzion Pro | Orzatty Studios</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="settings-page">
+    <div class="settings-container">
+        <header class="settings-header">
+            <a href="chat.html" class="back-btn">
+                <span>←</span>
+            </a>
+            <h1>Configuración</h1>
+        </header>
+
+        <div class="settings-content">
+            <div class="profile-section">
+                <div class="profile-info">
+                    <div class="profile-avatar">
+                        <span>👤</span>
+                    </div>
+                    <div class="profile-details">
+                        <h3 data-user-name>Usuario Invitado</h3>
+                        <p data-user-email>guest@orzatty.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-sections">
+                <section class="settings-section">
+                    <h2>General</h2>
+                    <div class="settings-options">
+                        <a href="donaciones.html" class="settings-option">
+                            <div class="option-icon">💝</div>
+                            <div class="option-content">
+                                <h4>Donaciones</h4>
+                                <p>Apoya el desarrollo de Orzion Pro</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </a>
+                        
+                        <div class="settings-option">
+                            <div class="option-icon">🎨</div>
+                            <div class="option-content">
+                                <h4>Personalización del Bot</h4>
+                                <p>Ajusta el comportamiento de Orzion Pro</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </div>
+                        
+                        <div class="settings-option" id="clearMemoryBtn">
+                            <div class="option-icon">🧠</div>
+                            <div class="option-content">
+                                <h4>Memoria</h4>
+                                <p>Borrar historial de conversaciones</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="settings-section">
+                    <h2>Personalización</h2>
+                    <div class="settings-options">
+                        <div class="settings-option">
+                            <div class="option-icon">📝</div>
+                            <div class="option-content">
+                                <h4>Instrucciones Personalizadas</h4>
+                                <p>Define cómo debe comportarse el bot</p>
+                                <textarea class="custom-instructions" placeholder="Ej: Responde siempre de manera formal y técnica..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="settings-option">
+                            <div class="option-icon">🎨</div>
+                            <div class="option-content">
+                                <h4>Esquema de Color</h4>
+                                <select class="theme-selector" id="themeSelector">
+                                    <option value="dark">Oscuro</option>
+                                    <option value="light">Claro</option>
+                                    <option value="system">Sistema</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="settings-option">
+                            <div class="option-icon">🌍</div>
+                            <div class="option-content">
+                                <h4>Idioma</h4>
+                                <select class="language-selector">
+                                    <option value="es">Español</option>
+                                    <option value="en">English</option>
+                                    <option value="fr">Français</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="settings-section">
+                    <h2>Privacidad</h2>
+                    <div class="settings-options">
+                        <div class="settings-option">
+                            <div class="option-icon">🔒</div>
+                            <div class="option-content">
+                                <h4>Control de Datos</h4>
+                                <p>Gestiona tu información y privacidad</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </div>
+                        
+                        <div class="settings-option">
+                            <div class="option-icon">🛡️</div>
+                            <div class="option-content">
+                                <h4>Seguridad</h4>
+                                <p>Configuración de seguridad de la cuenta</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="settings-section">
+                    <h2>Acerca de</h2>
+                    <div class="settings-options">
+                        <div class="settings-option">
+                            <div class="option-icon">📄</div>
+                            <div class="option-content">
+                                <h4>Términos y Políticas</h4>
+                                <p>Lee nuestros términos de servicio</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </div>
+                        
+                        <div class="settings-option">
+                            <div class="option-icon">⚖️</div>
+                            <div class="option-content">
+                                <h4>Licencias</h4>
+                                <p>Información sobre componentes utilizados</p>
+                            </div>
+                            <div class="option-arrow">→</div>
+                        </div>
+                        
+                        <div class="settings-option">
+                            <div class="option-icon">ℹ️</div>
+                            <div class="option-content">
+                                <h4>Versión de la App</h4>
+                                <p>v1.0.0 - Desarrollado por Orzatty Studios</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="settings-section">
+                    <div class="settings-options">
+                        <div class="settings-option logout-option" id="logoutBtn">
+                            <div class="option-icon">🚪</div>
+                            <div class="option-content">
+                                <h4>Cerrar Sesión</h4>
+                                <p>Salir de la aplicación</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="supabase.js"></script>
+    <script src="settings.js"></script>
+</body>
+</html>
